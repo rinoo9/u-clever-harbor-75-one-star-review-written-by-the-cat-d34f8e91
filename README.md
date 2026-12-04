@@ -8,4 +8,4 @@ Entry for the make.fun bounty [One-Star Review, Written by the Cat](https://make
 
 `main.py` (Python 3.13) writes the review to `/output/entry.txt`. It is deterministic: the same bytes on every run.
 
-> One star. He stole my sunny spot for a standing desk and types on my keyboard all day. The box listens. He doesn't.
+> One star. He took my sunny spot for a standing desk, types on my keyboard all day, then wonders why his emails say 'hhhhhhhh.'

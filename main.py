@@ -11,8 +11,9 @@ and writes exactly the same bytes on every run.
 import os
 
 ENTRY = (
-    "One star. He stole my sunny spot for a standing desk and types "
-    "on my keyboard all day. The box listens. He doesn't."
+    "One star. He took my sunny spot for a standing desk, types "
+    "on my keyboard all day, then wonders why his emails say "
+    "'hhhhhhhh.'"
 )
 
 # The gate requires 1 to 130 characters of non-whitespace UTF-8 text.
